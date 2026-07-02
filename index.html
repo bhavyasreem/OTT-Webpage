@@ -1,0 +1,2376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AetherStream - Stream your favorite movies, TV shows, and premium originals in ultra-4K quality. Join today and start watching.">
+    <title>AetherStream | Premium OTT Streaming & Entertainment</title>
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- --- HEADER / NAVIGATION BAR --- -->
+    <header class="header" id="mainHeader">
+        <div class="container">
+            <div class="nav-left">
+                <a href="#" class="logo" id="logo">
+                    <i class="fa-solid fa-play"></i> AetherStream
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#movies-section">Movies</a></li>
+                    <li><a href="#tv-shows-section">TV Shows</a></li>
+                    <li><a href="#kids-section">Kids</a></li>
+                    <li><a href="#hindi-section">Hindi</a></li>
+                    <li><a href="#telugu-section">Telugu</a></li>
+                    <li><a href="#tamil-section">Tamil</a></li>
+                    <li><a href="#popular-section">Originals</a></li>
+                    <li><a href="#watchlist-section">My List</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav-right">
+                <!-- Dynamic Search -->
+                <div class="search-container" id="searchContainer">
+                    <input type="text" class="search-input" id="searchInput" placeholder="Search movies, shows...">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+                
+                <!-- Watchlist count tracker -->
+                <a href="#watchlist-section" class="btn-icon-only watchlist-badge-container">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="watchlist-badge-count" id="watchlistCount">0</span>
+                </a>
+                
+                <!-- Profile Avatar Dropdown -->
+                <div class="profile-menu" id="profileMenu">
+                    <button class="avatar-btn" id="profileBtn">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="User Profile">
+                    </button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-user-info">
+                            <p>Alex Mercer</p>
+                            <span>Premium Plan User</span>
+                        </div>
+                        <ul>
+                            <li><a href="#"><i class="fa-regular fa-user"></i> My Account</a></li>
+                            <li><a href="#watchlist-section"><i class="fa-regular fa-bookmark"></i> My Watchlist</a></li>
+                            <li><a href="#plans-section"><i class="fa-solid fa-gem"></i> Upgrade Plan</a></li>
+                            <li><a href="#"><i class="fa-solid fa-sliders"></i> Settings</a></li>
+                            <hr>
+                            <li><a href="#" class="logout-link"><i class="fa-solid fa-arrow-right-from-bracket"></i> Sign Out</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- --- HERO BANNER --- -->
+    <section class="hero" id="heroBanner">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tagline">AETHERSTREAM ORIGINALS</span>
+                <h1 class="hero-title" id="heroTitle">Cosmos Odyssey</h1>
+                
+                <div class="hero-meta">
+                    <span class="meta-rating"><i class="fa-solid fa-star"></i> 8.9 IMDb</span>
+                    <span>2026</span>
+                    <span class="meta-badge">U/A 16+</span>
+                    <span class="meta-badge">4K Ultra HD</span>
+                    <span class="meta-badge">5.1 Atmos</span>
+                    <span>Sci-Fi / Adventure</span>
+                </div>
+                
+                <p class="hero-desc">
+                    Embark on an epic journey across unknown universes as a crew of rogue explorers uncover a cosmic secret that challenges the very foundation of human existence and time itself.
+                </p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-primary watch-trailer-btn" data-title="Cosmos Odyssey" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                        <i class="fa-solid fa-play"></i> Watch Now
+                    </button>
+                    <button class="btn btn-secondary add-watchlist-btn" data-id="cosmos-odyssey" data-title="Cosmos Odyssey" data-img="assets/poster_scifi.png" data-rating="8.9" data-year="2026">
+                        <i class="fa-solid fa-plus"></i> Add to Watchlist
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        
+        <!-- --- CONTINUE WATCHING --- -->
+        <section class="section-wrapper">
+            <h2 class="section-title">Continue Watching</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    
+                    <!-- Card 1 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&q=80" alt="Neon Edge">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Neon Edge" data-video="https://assets.mixkit.co/videos/preview/mixkit-cyberpunk-city-street-at-night-with-neon-lights-42995-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="neon-edge" data-title="Neon Edge" data-img="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&q=80" data-rating="8.4" data-year="2025">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Neon Edge</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.4</span>
+                                    <span>Season 1 Ep 4</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-progress-container">
+                            <div class="card-progress-bar" style="width: 72%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=400&q=80" alt="Chronicles of Camelot">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Chronicles of Camelot" data-video="https://assets.mixkit.co/videos/preview/mixkit-medieval-fantasy-warrior-training-with-a-sword-34354-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="chronicles-camelot" data-title="Chronicles of Camelot" data-img="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=400&q=80" data-rating="7.9" data-year="2024">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Chronicles of Camelot</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.9</span>
+                                    <span>Ep 8 of 10</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-progress-container">
+                            <div class="card-progress-bar" style="width: 45%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400&q=80" alt="Rebel Velocity">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Rebel Velocity" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="rebel-velocity" data-title="Rebel Velocity" data-img="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400&q=80" data-rating="8.1" data-year="2026">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Rebel Velocity</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.1</span>
+                                    <span>2h 14m remaining</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-progress-container">
+                            <div class="card-progress-bar" style="width: 15%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?w=400&q=80" alt="Shadow Assassin">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Shadow Assassin" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="shadow-assassin" data-title="Shadow Assassin" data-img="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?w=400&q=80" data-rating="8.6" data-year="2025">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Shadow Assassin</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.6</span>
+                                    <span>Season 2 Ep 1</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-progress-container">
+                            <div class="card-progress-bar" style="width: 88%"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- --- TRENDING NOW --- -->
+        <section class="section-wrapper" id="trending-section">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    
+                    <!-- Card 1 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="assets/poster_scifi.png" alt="Cosmos Odyssey">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Cosmos Odyssey" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="cosmos-odyssey" data-title="Cosmos Odyssey" data-img="assets/poster_scifi.png" data-rating="8.9" data-year="2026">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Cosmos Odyssey</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.9</span>
+                                    <span>Sci-Fi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=400&q=80" alt="Whispers in the Dark">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Whispers in the Dark" data-video="https://assets.mixkit.co/videos/preview/mixkit-shadowy-figure-running-through-dark-forest-34289-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="whispers-dark" data-title="Whispers in the Dark" data-img="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=400&q=80" data-rating="7.5" data-year="2025">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Whispers in the Dark</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.5</span>
+                                    <span>Horror / Thriller</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1514539079130-25950c84af65?w=400&q=80" alt="Kingdom of Runes">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Kingdom of Runes" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kingdom-runes" data-title="Kingdom of Runes" data-img="https://images.unsplash.com/photo-1514539079130-25950c84af65?w=400&q=80" data-rating="8.3" data-year="2026">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Kingdom of Runes</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.3</span>
+                                    <span>Fantasy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&q=80" alt="Classic Rewind">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Classic Rewind" data-video="https://assets.mixkit.co/videos/preview/mixkit-retro-film-projector-playing-old-movie-40455-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="classic-rewind" data-title="Classic Rewind" data-img="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&q=80" data-rating="8.0" data-year="2023">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Classic Rewind</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.0</span>
+                                    <span>Documentary</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- --- POPULAR MOVIES SECTION (Grid with Search filtering) --- -->
+        <section class="section-wrapper" id="movies-section">
+            <h2 class="section-title">Popular Movies</h2>
+            <div class="grid-container" id="popularMoviesGrid">
+                
+                <!-- Card 1 -->
+                <div class="movie-card" data-title="Cosmos Odyssey">
+                    <div class="card-img-wrapper">
+                        <img src="assets/poster_scifi.png" alt="Cosmos Odyssey">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Cosmos Odyssey" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="cosmos-odyssey" data-title="Cosmos Odyssey" data-img="assets/poster_scifi.png" data-rating="8.9" data-year="2026">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Cosmos Odyssey</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.9</span>
+                                <span>2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="movie-card" data-title="Neon Edge">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&q=80" alt="Neon Edge">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Neon Edge" data-video="https://assets.mixkit.co/videos/preview/mixkit-cyberpunk-city-street-at-night-with-neon-lights-42995-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="neon-edge" data-title="Neon Edge" data-img="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&q=80" data-rating="8.4" data-year="2025">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Neon Edge</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.4</span>
+                                <span>2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="movie-card" data-title="Whispers in the Dark">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=400&q=80" alt="Whispers in the Dark">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Whispers in the Dark" data-video="https://assets.mixkit.co/videos/preview/mixkit-shadowy-figure-running-through-dark-forest-34289-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="whispers-dark" data-title="Whispers in the Dark" data-img="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=400&q=80" data-rating="7.5" data-year="2025">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Whispers in the Dark</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.5</span>
+                                <span>2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="movie-card" data-title="Rebel Velocity">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400&q=80" alt="Rebel Velocity">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Rebel Velocity" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="rebel-velocity" data-title="Rebel Velocity" data-img="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400&q=80" data-rating="8.1" data-year="2026">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Rebel Velocity</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.1</span>
+                                <span>2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="movie-card" data-title="Kingdom of Runes">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1514539079130-25950c84af65?w=400&q=80" alt="Kingdom of Runes">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Kingdom of Runes" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="kingdom-runes" data-title="Kingdom of Runes" data-img="https://images.unsplash.com/photo-1514539079130-25950c84af65?w=400&q=80" data-rating="8.3" data-year="2026">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Kingdom of Runes</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.3</span>
+                                <span>2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="movie-card" data-title="Shadow Assassin">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?w=400&q=80" alt="Shadow Assassin">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Shadow Assassin" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="shadow-assassin" data-title="Shadow Assassin" data-img="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?w=400&q=80" data-rating="8.6" data-year="2025">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Shadow Assassin</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.6</span>
+                                <span>2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="movie-card" data-title="Love & Coffee">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&q=80" alt="Love & Coffee">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Love & Coffee" data-video="https://assets.mixkit.co/videos/preview/mixkit-romantic-couple-drinking-coffee-and-laughing-42283-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="love-coffee" data-title="Love & Coffee" data-img="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&q=80" data-rating="7.0" data-year="2024">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Love & Coffee</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.0</span>
+                                <span>2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="movie-card" data-title="Classic Rewind">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&q=80" alt="Classic Rewind">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Classic Rewind" data-video="https://assets.mixkit.co/videos/preview/mixkit-retro-film-projector-playing-old-movie-40455-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="classic-rewind" data-title="Classic Rewind" data-img="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&q=80" data-rating="8.0" data-year="2023">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Classic Rewind</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.0</span>
+                                <span>2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9: Frozen -->
+                <div class="movie-card" data-title="Frozen">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/0/05/Frozen_%282013_film%29_poster.jpg" alt="Frozen">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Frozen" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="kids-frozen" data-title="Frozen" data-img="https://upload.wikimedia.org/wikipedia/en/0/05/Frozen_%282013_film%29_poster.jpg" data-rating="7.4" data-year="2013">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Frozen</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.4</span>
+                                <span>2013</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10: Coco -->
+                <div class="movie-card" data-title="Coco">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/9/98/Coco_%282017_film%29_poster.jpg" alt="Coco">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Coco" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="kids-coco" data-title="Coco" data-img="https://upload.wikimedia.org/wikipedia/en/9/98/Coco_%282017_film%29_poster.jpg" data-rating="8.4" data-year="2017">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Coco</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.4</span>
+                                <span>2017</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 11: Moana -->
+                <div class="movie-card" data-title="Moana">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/2/26/Moana_Teaser_Poster.jpg" alt="Moana">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Moana" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="kids-moana" data-title="Moana" data-img="https://upload.wikimedia.org/wikipedia/en/2/26/Moana_Teaser_Poster.jpg" data-rating="7.6" data-year="2016">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Moana</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.6</span>
+                                <span>2016</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 12: Toy Story 4 -->
+                <div class="movie-card" data-title="Toy Story 4">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/4/4c/Toy_Story_4_poster.jpg" alt="Toy Story 4">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Toy Story 4" data-video="https://assets.mixkit.co/videos/preview/mixkit-retro-film-projector-playing-old-movie-40455-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="kids-toystory4" data-title="Toy Story 4" data-img="https://upload.wikimedia.org/wikipedia/en/4/4c/Toy_Story_4_poster.jpg" data-rating="7.7" data-year="2019">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Toy Story 4</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.7</span>
+                                <span>2019</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 13: Brahmastra -->
+                <div class="movie-card" data-title="Brahmastra">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/e/ea/Brahmastra_Part_One_Shiva.jpg" alt="Brahmastra">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Brahmāstra: Part One – Shiva" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="hindi-brahmastra" data-title="Brahmāstra: Part One – Shiva" data-img="https://upload.wikimedia.org/wikipedia/en/e/ea/Brahmastra_Part_One_Shiva.jpg" data-rating="5.6" data-year="2022">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Brahmāstra: Shiva</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 5.6</span>
+                                <span>2022</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 14: Jawan -->
+                <div class="movie-card" data-title="Jawan">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/3/39/Jawan_film_poster.jpg" alt="Jawan">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Jawan" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="hindi-jawan" data-title="Jawan" data-img="https://upload.wikimedia.org/wikipedia/en/3/39/Jawan_film_poster.jpg" data-rating="7.0" data-year="2023">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Jawan</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.0</span>
+                                <span>2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 15: Laapataa Ladies -->
+                <div class="movie-card" data-title="Laapataa Ladies">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/5/52/Laapataa_Ladies_poster.jpg" alt="Laapataa Ladies">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Laapataa Ladies" data-video="https://assets.mixkit.co/videos/preview/mixkit-romantic-couple-drinking-coffee-and-laughing-42283-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="hindi-laapataa" data-title="Laapataa Ladies" data-img="https://upload.wikimedia.org/wikipedia/en/5/52/Laapataa_Ladies_poster.jpg" data-rating="8.4" data-year="2024">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Laapataa Ladies</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.4</span>
+                                <span>2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 16: Animal -->
+                <div class="movie-card" data-title="Animal">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/9/90/Animal_%282023_film%29_poster.jpg" alt="Animal">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Animal" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="hindi-animal" data-title="Animal" data-img="https://upload.wikimedia.org/wikipedia/en/9/90/Animal_%282023_film%29_poster.jpg" data-rating="6.2" data-year="2023">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Animal</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 6.2</span>
+                                <span>2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 17: PK -->
+                <div class="movie-card" data-title="PK">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/c/c3/PK_poster.jpg" alt="PK">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="PK" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="hindi-pk" data-title="PK" data-img="https://upload.wikimedia.org/wikipedia/en/c/c3/PK_poster.jpg" data-rating="8.1" data-year="2014">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">PK</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.1</span>
+                                <span>2014</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 18: Gangubai Kathiawadi -->
+                <div class="movie-card" data-title="Gangubai Kathiawadi">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/8/89/Gangubai_Kathiawadi_film_poster.jpg" alt="Gangubai Kathiawadi">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Gangubai Kathiawadi" data-video="https://assets.mixkit.co/videos/preview/mixkit-crowd-applauding-in-a-dark-comedy-club-41710-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="hindi-gangubai" data-title="Gangubai Kathiawadi" data-img="https://upload.wikimedia.org/wikipedia/en/8/89/Gangubai_Kathiawadi_film_poster.jpg" data-rating="7.0" data-year="2022">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Gangubai Kathiawadi</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.0</span>
+                                <span>2022</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 19: RRR -->
+                <div class="movie-card" data-title="RRR">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg" alt="RRR">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="RRR" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="telugu-rrr" data-title="RRR" data-img="https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg" data-rating="7.8" data-year="2022">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">RRR</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.8</span>
+                                <span>2022</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 20: Salaar -->
+                <div class="movie-card" data-title="Salaar">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/a/a6/Salaar_Part_1_%E2%80%93_Ceasefire.jpg" alt="Salaar">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Salaar: Part 1 – Ceasefire" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="telugu-salaar" data-title="Salaar: Part 1 – Ceasefire" data-img="https://upload.wikimedia.org/wikipedia/en/a/a6/Salaar_Part_1_%E2%80%93_Ceasefire.jpg" data-rating="6.5" data-year="2023">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Salaar</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 6.5</span>
+                                <span>2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 21: Devara -->
+                <div class="movie-card" data-title="Devara">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/f/f0/Devara_Part_1.jpg" alt="Devara">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Devara: Part 1" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="telugu-devara" data-title="Devara: Part 1" data-img="https://upload.wikimedia.org/wikipedia/en/f/f0/Devara_Part_1.jpg" data-rating="6.3" data-year="2024">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Devara: Part 1</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 6.3</span>
+                                <span>2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 22: Pushpa: The Rise -->
+                <div class="movie-card" data-title="Pushpa">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/7/75/Pushpa_-_The_Rise_%282021_film%29.jpg" alt="Pushpa: The Rise">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Pushpa: The Rise" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="telugu-pushpa" data-title="Pushpa: The Rise" data-img="https://upload.wikimedia.org/wikipedia/en/7/75/Pushpa_-_The_Rise_%282021_film%29.jpg" data-rating="7.6" data-year="2021">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Pushpa: The Rise</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.6</span>
+                                <span>2021</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 23: Baahubali -->
+                <div class="movie-card" data-title="Baahubali">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/5/5f/Baahubali_The_Beginning_poster.jpg" alt="Baahubali: The Beginning">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Baahubali: The Beginning" data-video="https://assets.mixkit.co/videos/preview/mixkit-medieval-fantasy-warrior-training-with-a-sword-34354-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="telugu-baahubali" data-title="Baahubali: The Beginning" data-img="https://upload.wikimedia.org/wikipedia/en/5/5f/Baahubali_The_Beginning_poster.jpg" data-rating="8.0" data-year="2015">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Baahubali</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.0</span>
+                                <span>2015</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 24: Vikram -->
+                <div class="movie-card" data-title="Vikram">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/9/93/Vikram_2022_poster.jpg" alt="Vikram">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Vikram" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="tamil-vikram" data-title="Vikram" data-img="https://upload.wikimedia.org/wikipedia/en/9/93/Vikram_2022_poster.jpg" data-rating="8.3" data-year="2022">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Vikram</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 8.3</span>
+                                <span>2022</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 25: Leo -->
+                <div class="movie-card" data-title="Leo">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/7/75/Leo_%282023_Indian_film%29.jpg" alt="Leo">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Leo" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="tamil-leo" data-title="Leo" data-img="https://upload.wikimedia.org/wikipedia/en/7/75/Leo_%282023_Indian_film%29.jpg" data-rating="7.2" data-year="2023">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Leo</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.2</span>
+                                <span>2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 26: Thunivu -->
+                <div class="movie-card" data-title="Thunivu">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/6/65/Thunivu_poster.jpg" alt="Thunivu">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Thunivu" data-video="https://assets.mixkit.co/videos/preview/mixkit-cyberpunk-city-street-at-night-with-neon-lights-42995-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="tamil-thunivu" data-title="Thunivu" data-img="https://upload.wikimedia.org/wikipedia/en/6/65/Thunivu_poster.jpg" data-rating="6.1" data-year="2023">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Thunivu</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 6.1</span>
+                                <span>2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 27: Beast -->
+                <div class="movie-card" data-title="Beast">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/3/3d/Beast_2022_Indian_poster.jpg" alt="Beast">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Beast" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="tamil-beast" data-title="Beast" data-img="https://upload.wikimedia.org/wikipedia/en/3/3d/Beast_2022_Indian_poster.jpg" data-rating="5.2" data-year="2022">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Beast</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 5.2</span>
+                                <span>2022</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 28: Kabali -->
+                <div class="movie-card" data-title="Kabali">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/b/bd/Kabali_poster.jpg" alt="Kabali">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Kabali" data-video="https://assets.mixkit.co/videos/preview/mixkit-crowd-applauding-in-a-dark-comedy-club-41710-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="tamil-kabali" data-title="Kabali" data-img="https://upload.wikimedia.org/wikipedia/en/b/bd/Kabali_poster.jpg" data-rating="6.1" data-year="2016">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Kabali</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 6.1</span>
+                                <span>2016</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 29: Ponniyin Selvan: I -->
+                <div class="movie-card" data-title="Ponniyin Selvan">
+                    <div class="card-img-wrapper">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/c/c3/Ponniyin_Selvan_I.jpg" alt="Ponniyin Selvan: I">
+                        <div class="card-overlay">
+                            <div class="card-actions">
+                                <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Ponniyin Selvan: I" data-video="https://assets.mixkit.co/videos/preview/mixkit-medieval-fantasy-warrior-training-with-a-sword-34354-large.mp4">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <button class="btn-icon-only add-watchlist-btn" data-id="tamil-ps1" data-title="Ponniyin Selvan: I" data-img="https://upload.wikimedia.org/wikipedia/en/c/c3/Ponniyin_Selvan_I.jpg" data-rating="7.6" data-year="2022">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                            <h3 class="card-title">Ponniyin Selvan: I</h3>
+                            <div class="card-info">
+                                <span class="rating"><i class="fa-solid fa-star"></i> 7.6</span>
+                                <span>2022</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Dynamic No Results Message -->
+            <div id="noResults" style="display: none; text-align: center; padding: 3rem 0; color: var(--text-sec);">
+                <i class="fa-solid fa-film" style="font-size: 3rem; margin-bottom: 1rem; display: block; color: var(--text-muted);"></i>
+                <p>No movies matched your search query. Try another keyword!</p>
+            </div>
+        </section>
+
+        <!-- --- TOP TV SHOWS SECTION --- -->
+        <section class="section-wrapper" id="tv-shows-section">
+            <h2 class="section-title">Top TV Shows</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    
+                    <!-- TV Card 1 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400&q=80" alt="Apex Legends">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Apex Legends" data-video="https://assets.mixkit.co/videos/preview/mixkit-cyberpunk-city-street-at-night-with-neon-lights-42995-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="apex-legends" data-title="Apex Legends" data-img="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400&q=80" data-rating="8.8" data-year="2026">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Apex Legends</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.8</span>
+                                    <span>Sci-Fi / Action</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TV Card 2 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&q=80" alt="Crimson Horizon">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Crimson Horizon" data-video="https://assets.mixkit.co/videos/preview/mixkit-abstract-red-cells-background-40742-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="crimson-horizon" data-title="Crimson Horizon" data-img="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&q=80" data-rating="8.2" data-year="2025">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Crimson Horizon</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.2</span>
+                                    <span>Thriller</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TV Card 3 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=400&q=80" alt="Chronicles of Camelot">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Chronicles of Camelot" data-video="https://assets.mixkit.co/videos/preview/mixkit-medieval-fantasy-warrior-training-with-a-sword-34354-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="chronicles-camelot" data-title="Chronicles of Camelot" data-img="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=400&q=80" data-rating="7.9" data-year="2024">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Chronicles of Camelot</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.9</span>
+                                    <span>Drama / Fantasy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TV Card 4 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=400&q=80" alt="Whispers in the Dark">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Whispers in the Dark" data-video="https://assets.mixkit.co/videos/preview/mixkit-shadowy-figure-running-through-dark-forest-34289-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="whispers-dark" data-title="Whispers in the Dark" data-img="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=400&q=80" data-rating="7.5" data-year="2025">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Whispers in the Dark</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.5</span>
+                                    <span>Mystery / Horror</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TV Card 5: PAW Patrol -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/8/83/PAW_Patrol_The_Movie_poster.jpg" alt="PAW Patrol The Movie">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="PAW Patrol The Movie" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-pawpatrol" data-title="PAW Patrol The Movie" data-img="https://upload.wikimedia.org/wikipedia/en/8/83/PAW_Patrol_The_Movie_poster.jpg" data-rating="7.1" data-year="2021">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">PAW Patrol The Movie</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.1</span>
+                                    <span>Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TV Card 6: Peppa Pig -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/8/86/Peppa_Pig_logo.svg" alt="Peppa Pig" style="object-fit: contain; padding: 1.5rem; background: #fff5f7;">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Peppa Pig" data-video="https://assets.mixkit.co/videos/preview/mixkit-romantic-couple-drinking-coffee-and-laughing-42283-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-peppapig" data-title="Peppa Pig" data-img="https://upload.wikimedia.org/wikipedia/en/8/86/Peppa_Pig_logo.svg" data-rating="6.3" data-year="2004">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title" style="color: #ff007f;">Peppa Pig</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.3</span>
+                                    <span>Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TV Card 7: Doraemon -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/c/c8/Doraemon_volume_1_cover.jpg" alt="Doraemon">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Doraemon" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-doraemon" data-title="Doraemon" data-img="https://upload.wikimedia.org/wikipedia/en/c/c8/Doraemon_volume_1_cover.jpg" data-rating="8.2" data-year="2005">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Doraemon</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.2</span>
+                                    <span>Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TV Card 8: Shin-chan -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/9/92/Crayon_Shin-chan_vol_1_cover.jpg" alt="Shin-chan">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Shin-chan" data-video="https://assets.mixkit.co/videos/preview/mixkit-crowd-applauding-in-a-dark-comedy-club-41710-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-shinchan" data-title="Shin-chan" data-img="https://upload.wikimedia.org/wikipedia/en/9/92/Crayon_Shin-chan_vol_1_cover.jpg" data-rating="7.8" data-year="1992">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Shin-chan</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.8</span>
+                                    <span>Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TV Card 9: Chhota Bheem -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/f/f9/Chhota_Bheem.jpg" alt="Chhota Bheem">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Chhota Bheem" data-video="https://assets.mixkit.co/videos/preview/mixkit-medieval-fantasy-warrior-training-with-a-sword-34354-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-chhotabheem" data-title="Chhota Bheem" data-img="https://upload.wikimedia.org/wikipedia/en/f/f9/Chhota_Bheem.jpg" data-rating="6.8" data-year="2008">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Chhota Bheem</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.8</span>
+                                    <span>Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- --- KIDS CORNER SECTION --- -->
+        <section class="section-wrapper" id="kids-section">
+            <h2 class="section-title">Kids Corner</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    
+                    <!-- Card 1: Frozen -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/0/05/Frozen_%282013_film%29_poster.jpg" alt="Frozen">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Frozen" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-frozen" data-title="Frozen" data-img="https://upload.wikimedia.org/wikipedia/en/0/05/Frozen_%282013_film%29_poster.jpg" data-rating="7.4" data-year="2013">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Frozen</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.4</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Coco -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/9/98/Coco_%282017_film%29_poster.jpg" alt="Coco">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Coco" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-coco" data-title="Coco" data-img="https://upload.wikimedia.org/wikipedia/en/9/98/Coco_%282017_film%29_poster.jpg" data-rating="8.4" data-year="2017">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Coco</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.4</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Moana -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/2/26/Moana_Teaser_Poster.jpg" alt="Moana">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Moana" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-moana" data-title="Moana" data-img="https://upload.wikimedia.org/wikipedia/en/2/26/Moana_Teaser_Poster.jpg" data-rating="7.6" data-year="2016">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Moana</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.6</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Toy Story 4 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/4/4c/Toy_Story_4_poster.jpg" alt="Toy Story 4">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Toy Story 4" data-video="https://assets.mixkit.co/videos/preview/mixkit-retro-film-projector-playing-old-movie-40455-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-toystory4" data-title="Toy Story 4" data-img="https://upload.wikimedia.org/wikipedia/en/4/4c/Toy_Story_4_poster.jpg" data-rating="7.7" data-year="2019">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Toy Story 4</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.7</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: The Boss Baby -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/0/0e/The_Boss_Baby_poster.jpg" alt="The Boss Baby">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="The Boss Baby" data-video="https://assets.mixkit.co/videos/preview/mixkit-crowd-applauding-in-a-dark-comedy-club-41710-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-bossbaby" data-title="The Boss Baby" data-img="https://upload.wikimedia.org/wikipedia/en/0/0e/The_Boss_Baby_poster.jpg" data-rating="6.3" data-year="2017">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">The Boss Baby</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.3</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Finding Nemo -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/2/29/Finding_Nemo.jpg" alt="Finding Nemo">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Finding Nemo" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-findingnemo" data-title="Finding Nemo" data-img="https://upload.wikimedia.org/wikipedia/en/2/29/Finding_Nemo.jpg" data-rating="8.2" data-year="2003">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Finding Nemo</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.2</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7: Kung Fu Panda -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/7/76/Kungfupanda.jpg" alt="Kung Fu Panda">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Kung Fu Panda" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-kungfupanda" data-title="Kung Fu Panda" data-img="https://upload.wikimedia.org/wikipedia/en/7/76/Kungfupanda.jpg" data-rating="7.6" data-year="2008">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Kung Fu Panda</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.6</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8: Spider-Man: Into the Spider-Verse -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/f/fa/Spider-Man_Into_the_Spider-Verse_poster.png" alt="Spider-Man: Into the Spider-Verse">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Spider-Man: Into the Spider-Verse" data-video="https://assets.mixkit.co/videos/preview/mixkit-cyberpunk-city-street-at-night-with-neon-lights-42995-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-spiderverse" data-title="Spider-Man: Into the Spider-Verse" data-img="https://upload.wikimedia.org/wikipedia/en/f/fa/Spider-Man_Into_the_Spider-Verse_poster.png" data-rating="8.4" data-year="2018">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Spider-Man: Into the Spider-Verse</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.4</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 9: PAW Patrol -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/8/83/PAW_Patrol_The_Movie_poster.jpg" alt="PAW Patrol The Movie">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="PAW Patrol The Movie" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-pawpatrol" data-title="PAW Patrol The Movie" data-img="https://upload.wikimedia.org/wikipedia/en/8/83/PAW_Patrol_The_Movie_poster.jpg" data-rating="7.1" data-year="2021">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">PAW Patrol The Movie</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.1</span>
+                                    <span>Show • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 10: Peppa Pig -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/8/86/Peppa_Pig_logo.svg" alt="Peppa Pig" style="object-fit: contain; padding: 1.5rem; background: #fff5f7;">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Peppa Pig" data-video="https://assets.mixkit.co/videos/preview/mixkit-romantic-couple-drinking-coffee-and-laughing-42283-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-peppapig" data-title="Peppa Pig" data-img="https://upload.wikimedia.org/wikipedia/en/8/86/Peppa_Pig_logo.svg" data-rating="6.3" data-year="2004">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title" style="color: #ff007f;">Peppa Pig</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.3</span>
+                                    <span>Show • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 11: Doraemon -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/c/c8/Doraemon_volume_1_cover.jpg" alt="Doraemon">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Doraemon" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-doraemon" data-title="Doraemon" data-img="https://upload.wikimedia.org/wikipedia/en/c/c8/Doraemon_volume_1_cover.jpg" data-rating="8.2" data-year="2005">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Doraemon</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.2</span>
+                                    <span>Serial • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 12: Masha and the Bear -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Masha_and_The_Bear_2023.png" alt="Masha and the Bear" style="object-fit: contain; padding: 1rem; background: #fffde6;">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Masha and the Bear" data-video="https://assets.mixkit.co/videos/preview/mixkit-misty-creepy-woods-at-night-42289-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-mashabear" data-title="Masha and the Bear" data-img="https://upload.wikimedia.org/wikipedia/commons/f/ff/Masha_and_The_Bear_2023.png" data-rating="7.5" data-year="2009">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title" style="color: #b35900;">Masha and the Bear</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.5</span>
+                                    <span>Show • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 13: Chhota Bheem -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/f/f9/Chhota_Bheem.jpg" alt="Chhota Bheem">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Chhota Bheem" data-video="https://assets.mixkit.co/videos/preview/mixkit-medieval-fantasy-warrior-training-with-a-sword-34354-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-chhotabheem" data-title="Chhota Bheem" data-img="https://upload.wikimedia.org/wikipedia/en/f/f9/Chhota_Bheem.jpg" data-rating="6.8" data-year="2008">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Chhota Bheem</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.8</span>
+                                    <span>Serial • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 14: Shin-chan -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/9/92/Crayon_Shin-chan_vol_1_cover.jpg" alt="Shin-chan">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Shin-chan" data-video="https://assets.mixkit.co/videos/preview/mixkit-crowd-applauding-in-a-dark-comedy-club-41710-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="kids-shinchan" data-title="Shin-chan" data-img="https://upload.wikimedia.org/wikipedia/en/9/92/Crayon_Shin-chan_vol_1_cover.jpg" data-rating="7.8" data-year="1992">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Shin-chan</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.8</span>
+                                    <span>Serial • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- --- HINDI HITS SECTION --- -->
+        <section class="section-wrapper" id="hindi-section">
+            <h2 class="section-title">Hindi Hits</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    
+                    <!-- Card 1: Brahmastra -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/e/ea/Brahmastra_Part_One_Shiva.jpg" alt="Brahmastra">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Brahmāstra: Part One – Shiva" data-video="https://assets.mixkit.co/videos/preview/mixkit-mystic-magical-light-burst-in-darkness-41604-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="hindi-brahmastra" data-title="Brahmāstra: Part One – Shiva" data-img="https://upload.wikimedia.org/wikipedia/en/e/ea/Brahmastra_Part_One_Shiva.jpg" data-rating="5.6" data-year="2022">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Brahmāstra: Shiva</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 5.6</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Jawan -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/3/39/Jawan_film_poster.jpg" alt="Jawan">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Jawan" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="hindi-jawan" data-title="Jawan" data-img="https://upload.wikimedia.org/wikipedia/en/3/39/Jawan_film_poster.jpg" data-rating="7.0" data-year="2023">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Jawan</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.0</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Laapataa Ladies -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/5/52/Laapataa_Ladies_poster.jpg" alt="Laapataa Ladies">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Laapataa Ladies" data-video="https://assets.mixkit.co/videos/preview/mixkit-romantic-couple-drinking-coffee-and-laughing-42283-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="hindi-laapataa" data-title="Laapataa Ladies" data-img="https://upload.wikimedia.org/wikipedia/en/5/52/Laapataa_Ladies_poster.jpg" data-rating="8.4" data-year="2024">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Laapataa Ladies</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.4</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Animal -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/9/90/Animal_%282023_film%29_poster.jpg" alt="Animal">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Animal" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="hindi-animal" data-title="Animal" data-img="https://upload.wikimedia.org/wikipedia/en/9/90/Animal_%282023_film%29_poster.jpg" data-rating="6.2" data-year="2023">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Animal</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.2</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: PK -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/c/c3/PK_poster.jpg" alt="PK">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="PK" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="hindi-pk" data-title="PK" data-img="https://upload.wikimedia.org/wikipedia/en/c/c3/PK_poster.jpg" data-rating="8.1" data-year="2014">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">PK</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.1</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Gangubai Kathiawadi -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/8/89/Gangubai_Kathiawadi_film_poster.jpg" alt="Gangubai Kathiawadi">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Gangubai Kathiawadi" data-video="https://assets.mixkit.co/videos/preview/mixkit-crowd-applauding-in-a-dark-comedy-club-41710-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="hindi-gangubai" data-title="Gangubai Kathiawadi" data-img="https://upload.wikimedia.org/wikipedia/en/8/89/Gangubai_Kathiawadi_film_poster.jpg" data-rating="7.0" data-year="2022">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Gangubai Kathiawadi</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.0</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- --- TELUGU BLOCKBUSTERS SECTION --- -->
+        <section class="section-wrapper" id="telugu-section">
+            <h2 class="section-title">Telugu Blockbusters</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    
+                    <!-- Card 1: RRR -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg" alt="RRR">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="RRR" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="telugu-rrr" data-title="RRR" data-img="https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg" data-rating="7.8" data-year="2022">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">RRR</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.8</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Salaar -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/a/a6/Salaar_Part_1_%E2%80%93_Ceasefire.jpg" alt="Salaar">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Salaar: Part 1 – Ceasefire" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="telugu-salaar" data-title="Salaar: Part 1 – Ceasefire" data-img="https://upload.wikimedia.org/wikipedia/en/a/a6/Salaar_Part_1_%E2%80%93_Ceasefire.jpg" data-rating="6.5" data-year="2023">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Salaar</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.5</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Devara -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/f/f0/Devara_Part_1.jpg" alt="Devara">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Devara: Part 1" data-video="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="telugu-devara" data-title="Devara: Part 1" data-img="https://upload.wikimedia.org/wikipedia/en/f/f0/Devara_Part_1.jpg" data-rating="6.3" data-year="2024">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Devara: Part 1</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.3</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Pushpa: The Rise -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/7/75/Pushpa_-_The_Rise_%282021_film%29.jpg" alt="Pushpa: The Rise">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Pushpa: The Rise" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="telugu-pushpa" data-title="Pushpa: The Rise" data-img="https://upload.wikimedia.org/wikipedia/en/7/75/Pushpa_-_The_Rise_%282021_film%29.jpg" data-rating="7.6" data-year="2021">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Pushpa: The Rise</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.6</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Baahubali -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/5/5f/Baahubali_The_Beginning_poster.jpg" alt="Baahubali: The Beginning">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Baahubali: The Beginning" data-video="https://assets.mixkit.co/videos/preview/mixkit-medieval-fantasy-warrior-training-with-a-sword-34354-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="telugu-baahubali" data-title="Baahubali: The Beginning" data-img="https://upload.wikimedia.org/wikipedia/en/5/5f/Baahubali_The_Beginning_poster.jpg" data-rating="8.0" data-year="2015">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Baahubali: Beginning</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.0</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- --- TAMIL HITS SECTION --- -->
+        <section class="section-wrapper" id="tamil-section">
+            <h2 class="section-title">Tamil Hits</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    
+                    <!-- Card 1: Vikram -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/9/93/Vikram_2022_poster.jpg" alt="Vikram">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Vikram" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="tamil-vikram" data-title="Vikram" data-img="https://upload.wikimedia.org/wikipedia/en/9/93/Vikram_2022_poster.jpg" data-rating="8.3" data-year="2022">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Vikram</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.3</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Leo -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/7/75/Leo_%282023_Indian_film%29.jpg" alt="Leo">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Leo" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="tamil-leo" data-title="Leo" data-img="https://upload.wikimedia.org/wikipedia/en/7/75/Leo_%282023_Indian_film%29.jpg" data-rating="7.2" data-year="2023">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Leo</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.2</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Thunivu -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/6/65/Thunivu_poster.jpg" alt="Thunivu">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Thunivu" data-video="https://assets.mixkit.co/videos/preview/mixkit-cyberpunk-city-street-at-night-with-neon-lights-42995-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="tamil-thunivu" data-title="Thunivu" data-img="https://upload.wikimedia.org/wikipedia/en/6/65/Thunivu_poster.jpg" data-rating="6.1" data-year="2023">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Thunivu</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.1</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Beast -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/3/3d/Beast_2022_Indian_poster.jpg" alt="Beast">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Beast" data-video="https://assets.mixkit.co/videos/preview/mixkit-ninja-sword-fight-close-up-shots-34351-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="tamil-beast" data-title="Beast" data-img="https://upload.wikimedia.org/wikipedia/en/3/3d/Beast_2022_Indian_poster.jpg" data-rating="5.2" data-year="2022">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Beast</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 5.2</span>
+                                    <span>Movie • Netflix</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Kabali -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/b/bd/Kabali_poster.jpg" alt="Kabali">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Kabali" data-video="https://assets.mixkit.co/videos/preview/mixkit-crowd-applauding-in-a-dark-comedy-club-41710-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="tamil-kabali" data-title="Kabali" data-img="https://upload.wikimedia.org/wikipedia/en/b/bd/Kabali_poster.jpg" data-rating="6.1" data-year="2016">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Kabali</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.1</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Ponniyin Selvan: I -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/c/c3/Ponniyin_Selvan_I.jpg" alt="Ponniyin Selvan: I">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Ponniyin Selvan: I" data-video="https://assets.mixkit.co/videos/preview/mixkit-medieval-fantasy-warrior-training-with-a-sword-34354-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="tamil-ps1" data-title="Ponniyin Selvan: I" data-img="https://upload.wikimedia.org/wikipedia/en/c/c3/Ponniyin_Selvan_I.jpg" data-rating="7.6" data-year="2022">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Ponniyin Selvan: I</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.6</span>
+                                    <span>Movie • Disney+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- --- RECENTLY ADDED SECTION --- -->
+        <section class="section-wrapper">
+            <h2 class="section-title">Recently Added</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    
+                    <!-- Card 1 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&q=80" alt="Love & Coffee">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Love & Coffee" data-video="https://assets.mixkit.co/videos/preview/mixkit-romantic-couple-drinking-coffee-and-laughing-42283-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="love-coffee" data-title="Love & Coffee" data-img="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&q=80" data-rating="7.0" data-year="2024">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Love & Coffee</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 7.0</span>
+                                    <span>Romance</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=400&q=80" alt="Neon Comedy Club">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Neon Comedy Club" data-video="https://assets.mixkit.co/videos/preview/mixkit-crowd-applauding-in-a-dark-comedy-club-41710-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="neon-comedy" data-title="Neon Comedy Club" data-img="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=400&q=80" data-rating="6.8" data-year="2025">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Neon Comedy Club</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 6.8</span>
+                                    <span>Comedy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="movie-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400&q=80" alt="Rebel Velocity">
+                            <div class="card-overlay">
+                                <div class="card-actions">
+                                    <button class="btn-icon-only btn-play-card watch-trailer-btn" data-title="Rebel Velocity" data-video="https://assets.mixkit.co/videos/preview/mixkit-underground-car-race-with-neon-lights-42998-large.mp4">
+                                        <i class="fa-solid fa-play"></i>
+                                    </button>
+                                    <button class="btn-icon-only add-watchlist-btn" data-id="rebel-velocity" data-title="Rebel Velocity" data-img="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400&q=80" data-rating="8.1" data-year="2026">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                                <h3 class="card-title">Rebel Velocity</h3>
+                                <div class="card-info">
+                                    <span class="rating"><i class="fa-solid fa-star"></i> 8.1</span>
+                                    <span>Action</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- --- DYNAMIC MY WATCHLIST SECTION --- -->
+        <section class="section-wrapper" id="watchlist-section" style="display: none;">
+            <h2 class="section-title">My Watchlist</h2>
+            <div class="grid-container" id="watchlistGrid">
+                <!-- Dynamically populated from JS -->
+            </div>
+            <div id="emptyWatchlist" style="text-align: center; padding: 2rem 0; color: var(--text-muted);">
+                <i class="fa-regular fa-folder-open" style="font-size: 2.5rem; margin-bottom: 1rem; display: block;"></i>
+                <p>Your watchlist is empty. Tap "+" on any show or movie to add it here!</p>
+            </div>
+        </section>
+
+        <!-- --- GENRES SECTION --- -->
+        <section class="section-wrapper" id="genres-section">
+            <h2 class="section-title">Explore Genres</h2>
+            <div class="genre-grid">
+                
+                <div class="genre-card">
+                    <i class="fa-solid fa-jet-fighter"></i>
+                    <span>Action</span>
+                </div>
+                
+                <div class="genre-card">
+                    <i class="fa-solid fa-face-laugh-beam"></i>
+                    <span>Comedy</span>
+                </div>
+                
+                <div class="genre-card">
+                    <i class="fa-solid fa-masks-theater"></i>
+                    <span>Drama</span>
+                </div>
+                
+                <div class="genre-card">
+                    <i class="fa-solid fa-ghost"></i>
+                    <span>Horror</span>
+                </div>
+                
+                <div class="genre-card">
+                    <i class="fa-solid fa-user-ninja"></i>
+                    <span>Thriller</span>
+                </div>
+                
+                <div class="genre-card">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Romance</span>
+                </div>
+                
+                <div class="genre-card">
+                    <i class="fa-solid fa-user-astronaut"></i>
+                    <span>Sci-Fi</span>
+                </div>
+                
+                <div class="genre-card">
+                    <i class="fa-solid fa-palette"></i>
+                    <span>Animation</span>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- --- SUBSCRIPTION PLANS SECTION --- -->
+        <section class="section-wrapper" id="plans-section">
+            <div class="plans-header">
+                <h2 class="section-title" style="margin-bottom: 0;">Choose the Perfect Plan</h2>
+                <p style="color: var(--text-sec);">Choose a plan that fits your streaming style. Switch or cancel anytime.</p>
+                
+                <!-- Monthly / Yearly Billing Toggle -->
+                <div class="billing-toggle-container">
+                    <button class="toggle-btn active" id="billingMonthly">Monthly</button>
+                    <button class="toggle-btn" id="billingYearly">Yearly <span class="discount-badge">Save 20%</span></button>
+                </div>
+            </div>
+            
+            <div class="plans-grid">
+                <!-- Basic Plan -->
+                <div class="plan-card" id="planBasic">
+                    <h3 class="plan-name">Basic</h3>
+                    <div class="plan-price-box">
+                        <span class="plan-price" id="priceBasic">$7.99</span>
+                        <span class="plan-period" id="periodBasic">/mo</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i> Good video quality (720p)</li>
+                        <li><i class="fa-solid fa-check"></i> Watch on mobile or tablet</li>
+                        <li><i class="fa-solid fa-check"></i> 1 active screen</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Ad-free streaming</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Offline downloads</li>
+                    </ul>
+                    <button class="btn btn-secondary select-plan-btn" data-plan="Basic">Select Basic</button>
+                </div>
+                
+                <!-- Standard Plan (Recommended) -->
+                <div class="plan-card popular" id="planStandard">
+                    <h3 class="plan-name">Standard</h3>
+                    <div class="plan-price-box">
+                        <span class="plan-price" id="priceStandard">$12.99</span>
+                        <span class="plan-period" id="periodStandard">/mo</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i> Great Full HD quality (1080p)</li>
+                        <li><i class="fa-solid fa-check"></i> Watch on phone, tablet, TV, PC</li>
+                        <li><i class="fa-solid fa-check"></i> 2 active screens simultaneously</li>
+                        <li><i class="fa-solid fa-check"></i> Ad-free streaming</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Offline downloads</li>
+                    </ul>
+                    <button class="btn btn-primary select-plan-btn" data-plan="Standard">Select Standard</button>
+                </div>
+                
+                <!-- Premium Plan -->
+                <div class="plan-card" id="planPremium">
+                    <h3 class="plan-name">Premium</h3>
+                    <div class="plan-price-box">
+                        <span class="plan-price" id="pricePremium">$16.99</span>
+                        <span class="plan-period" id="periodPremium">/mo</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i> Best Ultra HD quality (4K HDR)</li>
+                        <li><i class="fa-solid fa-check"></i> Watch on any device anywhere</li>
+                        <li><i class="fa-solid fa-check"></i> 4 active screens simultaneously</li>
+                        <li><i class="fa-solid fa-check"></i> Ad-free streaming</li>
+                        <li><i class="fa-solid fa-check"></i> Dolby Atmos sound enabled</li>
+                    </ul>
+                    <button class="btn btn-secondary select-plan-btn" data-plan="Premium">Select Premium</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- --- TESTIMONIALS SECTION --- -->
+        <section class="section-wrapper" id="testimonials-section">
+            <h2 class="section-title">What Our Streamers Say</h2>
+            <div class="testimonials-grid">
+                
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "The video playback load times are extremely fast and the audio output in 5.1 Atmos is insane. AetherStream has the best interface design out there!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Author 1">
+                        </div>
+                        <div class="author-info">
+                            <h4>David Vance</h4>
+                            <span>Movie Critic, Cinephile</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "The selection of sci-fi originals is top-tier. I loved 'Cosmos Odyssey'. Being able to easily add shows to my list makes tracking really straightforward."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Author 2">
+                        </div>
+                        <div class="author-info">
+                            <h4>Elena Rostova</h4>
+                            <span>Graphic Designer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "I downgraded from Netflix to the AetherStream Standard plan, and it's totally worth it. Crystal clear Full HD, absolutely no buffering, and sleek design."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Author 3">
+                        </div>
+                        <div class="author-info">
+                            <h4>Marcus Aurel</h4>
+                            <span>Tech Blogger</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- --- FAQ SECTION (ACCORDION) --- -->
+        <section class="section-wrapper" id="faq-section">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What is AetherStream?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            AetherStream is a premium subscription streaming service that allows members to watch movies, TV shows, and award-winning originals on an internet-connected device without commercials.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How much does AetherStream cost?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Watch AetherStream on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from $7.99 to $16.99 a month. No extra costs, no contracts.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Where can I watch?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Watch anywhere, anytime. Sign in with your AetherStream account to watch instantly on the web at aetherstream.com or on any internet-connected device that offers the AetherStream app.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How do I cancel my subscription?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            AetherStream is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What content is suitable for kids?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            AetherStream has a comprehensive parental control filter. The kids profile is included with your subscription and gives parents control over maximum age rating locks, and pin protections for adult content.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- --- FOOTER --- -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fa-solid fa-play"></i> AetherStream
+                    </a>
+                    <p class="footer-desc">
+                        AetherStream is a leading global entertainment platform offering ultra high-fidelity cinema experiences right in your living room or on the go.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" class="btn-icon-only"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn-icon-only"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="btn-icon-only"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn-icon-only"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#movies-section">Movies</a></li>
+                        <li><a href="#tv-shows-section">TV Shows</a></li>
+                        <li><a href="#genres-section">Genres</a></li>
+                        <li><a href="#popular-section">Originals</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Preferences</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to our newsletter to receive the latest release dates and pricing specials.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to Newsletter successfully!'); this.reset();">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+                
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-links">
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Help Center</a>
+                </div>
+                <p class="copyright">&copy; 2026 AetherStream Inc. All Rights Reserved. Designed by Antigravity.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- CINEMATIC TRAILER MODAL --- -->
+    <div class="modal-overlay" id="trailerModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="video-player-container">
+                <!-- Looping cinematic animation background -->
+                <video class="simulated-video-bg" id="modalVideo" loop playsinline muted>
+                    <source src="https://assets.mixkit.co/videos/preview/mixkit-nebula-in-outer-space-41718-large.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                
+                <!-- Player Controls overlay -->
+                <div class="video-canvas-overlay">
+                    <div>
+                        <h2 class="video-info-title" id="modalVideoTitle">Cosmos Odyssey</h2>
+                        <div class="video-info-meta">
+                            <span class="meta-rating"><i class="fa-solid fa-star"></i> 8.9 Rating</span>
+                            <span>AetherStream Original</span>
+                            <span>4K Ultra HD</span>
+                        </div>
+                    </div>
+                    
+                    <div class="video-controls">
+                        <!-- Play/Pause -->
+                        <button class="video-ctrl-btn" id="videoPlayPauseBtn"><i class="fa-solid fa-pause"></i></button>
+                        
+                        <!-- Progress Slider -->
+                        <div class="video-progress-wrapper">
+                            <span class="video-time" id="videoCurrentTime">00:15</span>
+                            <div class="video-slider-bar" id="videoProgressSlider">
+                                <div class="video-slider-fill" id="videoProgressFill" style="width: 25%;"></div>
+                            </div>
+                            <span class="video-time" id="videoDuration">02:30</span>
+                        </div>
+                        
+                        <!-- Volume & Mute -->
+                        <div class="video-volume-wrapper">
+                            <button class="video-ctrl-btn" id="videoMuteBtn"><i class="fa-solid fa-volume-high"></i></button>
+                            <div class="video-volume-slider" id="videoVolumeSlider">
+                                <div class="video-volume-fill" id="videoVolumeFill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Fullscreen -->
+                        <button class="video-ctrl-btn" id="videoFullscreenBtn"><i class="fa-solid fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
